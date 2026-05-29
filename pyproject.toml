@@ -5,8 +5,8 @@ skip = "./.*,docs/AUTHORS.txt,docs/history/*,docs/spelling_wordlist.txt,Changelo
 [tool.coverage.run]
 branch = true
 cover_pylib = false
-include = ["*kombu/*"]
-omit = ["kombu.tests.*"]
+include = ["*kombu_hiver/*"]
+omit = ["kombu_hiver.tests.*"]
 
 [tool.coverage.report]
 exclude_lines = [
@@ -18,5 +18,5 @@ omit = [
     "*/python?.?/*",
     "*/site-packages/*",
     "*/pypy/*",
-    "*kombu/utils/debug.py",
+    "*kombu_hiver/utils/debug.py",
 ]

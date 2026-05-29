@@ -1,4 +1,4 @@
-PROJ=kombu
+PROJ=kombu_hiver
 PGPIDENT="Celery Security Team"
 PYTHON=python
 PYTEST=py.test
@@ -143,7 +143,7 @@ test:
 	$(PYTHON) setup.py test
 
 cov:
-	$(PYTEST) -x --cov=kombu --cov-report=html
+	$(PYTEST) -x --cov=kombu_hiver --cov-report=html
 
 build:
 	$(PYTHON) setup.py sdist bdist_wheel

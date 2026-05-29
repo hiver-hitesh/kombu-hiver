@@ -11,7 +11,7 @@ include TODO
 include setup.cfg
 recursive-include extra *
 recursive-include docs *
-recursive-include kombu *.py
+recursive-include kombu_hiver *.py
 recursive-include t *.py
 recursive-include requirements *.txt
 recursive-include funtests *.py setup.cfg

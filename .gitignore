@@ -21,8 +21,8 @@ downloads
 Documentation/*
 .tox/
 nosetests.xml
-kombu/tests/cover
-kombu/tests/coverage.xml
+kombu_hiver/tests/cover
+kombu_hiver/tests/coverage.xml
 .coverage
 dump.rdb
 .idea/

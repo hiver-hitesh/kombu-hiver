@@ -24,7 +24,7 @@ def add_doc(m):
 
 pats = {re_meta: add_default, re_doc: add_doc}
 here = os.path.abspath(os.path.dirname(__file__))
-meta_fh = open(os.path.join(here, 'kombu/__init__.py'))
+meta_fh = open(os.path.join(here, 'kombu_hiver/__init__.py'))
 try:
     meta = {}
     for line in meta_fh:
@@ -81,7 +81,7 @@ def readme():
 
 
 setup(
-    name='kombu',
+    name='kombu-hiver',
     packages=setuptools.find_packages(exclude=['t', 't.*']),
     version=meta['version'],
     description=meta['doc'],

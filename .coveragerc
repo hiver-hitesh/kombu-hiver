@@ -1,32 +1,32 @@
 [run]
 branch = 1
 cover_pylib = 0
-include=*kombu/*
-omit = kombu.tests.*
+include=*kombu_hiver/*
+omit = kombu_hiver.tests.*
 
 [report]
 omit =
     */python?.?/*
     */site-packages/*
     */pypy/*
-    *kombu/async/http/urllib3_client.py
-    *kombu/five.py
-    *kombu/transport/mongodb.py
-    *kombu/transport/filesystem.py
-    *kombu/transport/sqlalchemy/*
-    *kombu/utils.compat.py
-    *kombu/utils/eventio.py
-    *kombu/async/debug.py
-    *kombu/transport/amqplib.py
-    *kombu/transport/couchdb.py
-    *kombu/transport/beanstalk.py
-    *kombu/transport/sqlalchemy.py
-    *kombu/transport/zookeeper.py
-    *kombu/transport/zmq.py
-    *kombu/transport/django.py
-    *kombu/transport/pyro.py
-    *kombu/transport/azurestoragequeues.py
-    *kombu/transport/qpid*
+    *kombu_hiver/async/http/urllib3_client.py
+    *kombu_hiver/five.py
+    *kombu_hiver/transport/mongodb.py
+    *kombu_hiver/transport/filesystem.py
+    *kombu_hiver/transport/sqlalchemy/*
+    *kombu_hiver/utils.compat.py
+    *kombu_hiver/utils/eventio.py
+    *kombu_hiver/async/debug.py
+    *kombu_hiver/transport/amqplib.py
+    *kombu_hiver/transport/couchdb.py
+    *kombu_hiver/transport/beanstalk.py
+    *kombu_hiver/transport/sqlalchemy.py
+    *kombu_hiver/transport/zookeeper.py
+    *kombu_hiver/transport/zmq.py
+    *kombu_hiver/transport/django.py
+    *kombu_hiver/transport/pyro.py
+    *kombu_hiver/transport/azurestoragequeues.py
+    *kombu_hiver/transport/qpid*
 exclude_lines =
     pragma: no cover
 
